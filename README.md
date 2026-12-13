@@ -2,13 +2,16 @@
 
 **Independent Full-Stack & AI Engineer**
 
-I build web applications, SaaS products and AI-powered automation for businesses. My focus is on practical solutions, maintainable code, reliable integrations and a clear user experience.
+I build web applications, SaaS products, AI bots, intelligent assistants and business automation solutions. My focus is on practical solutions, maintainable code, reliable integrations and a clear user experience.
 
 ## What I work on
 
 - Full-stack web applications and SaaS development
 - Backend APIs, databases and third-party integrations
-- AI assistants, LLM integrations and workflow automation
+- AI-powered chatbots and assistants for customer support, sales and internal operations
+- AI agents, LLM integrations and conversational interfaces
+- Business process automation, n8n workflows and integrations between services
+- Telegram bots and automated customer communication
 - Technical SEO, performance and deployment
 
 ## Selected projects
