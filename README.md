@@ -21,7 +21,7 @@ I build web applications, SaaS products and AI-powered automation for businesses
 
 ## Tools and technologies
 
-TypeScript, JavaScript, Python, React, Next.js, PostgreSQL, Supabase, Docker, GitHub Actions, REST APIs and n8n.
+TypeScript, JavaScript, Python, React, Next.js, Vue.js, Nuxt, PostgreSQL, Supabase, Docker, GitHub Actions, REST APIs and n8n.
 
 ## Collaboration
 
