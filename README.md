@@ -1,16 +1,28 @@
-## Hi there 👋
+# Peter Popov
 
-<!--
-**PeterParker1107-2003/PeterParker1107-2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Independent Full-Stack & AI Engineer**
 
-Here are some ideas to get you started:
+I build web applications, SaaS products and AI-powered automation for businesses. My focus is on practical solutions, maintainable code, reliable integrations and a clear user experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- Full-stack web applications and SaaS development
+- Backend APIs, databases and third-party integrations
+- AI assistants, LLM integrations and workflow automation
+- Technical SEO, performance and deployment
+
+## Selected projects
+
+| Project | Description |
+| --- | --- |
+| [PublPost](https://demo.publpost.ru) | SaaS platform for AI-assisted content creation, social media management and automated publishing. Demo available; in development. |
+| [SravniKurs](https://sravnikurs.ru) | Educational course comparison platform with catalogs, search, filters and ratings. |
+| [Romanov Home](https://romanovhomes.ru) | Real estate website with property listings and commercial service pages. |
+
+## Tools and technologies
+
+TypeScript, JavaScript, Python, React, Next.js, PostgreSQL, Supabase, Docker, GitHub Actions, REST APIs and n8n.
+
+## Collaboration
+
+Open to remote freelance projects and ongoing technical collaboration. Commercial project repositories remain private; selected live demos are linked above.
